@@ -1,0 +1,13 @@
+﻿  project_3.cpp
+D:\Dana\про\project_3\project_3.cpp(122,15): error C2065: 'blockIdx': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(122,28): error C2065: 'blockDim': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(122,41): error C2065: 'threadIdx': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(123,15): error C2065: 'blockIdx': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(123,28): error C2065: 'blockDim': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(123,41): error C2065: 'threadIdx': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(134,13): error C2065: 'blockIdx': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(134,26): error C2065: 'blockDim': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(134,39): error C2065: 'threadIdx': undeclared identifier
+D:\Dana\про\project_3\project_3.cpp(141,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+D:\Dana\про\project_3\project_3.cpp(195,21): error C2059: syntax error: '<'
+D:\Dana\про\project_3\project_3.cpp(254,20): error C2059: syntax error: '<'

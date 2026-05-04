@@ -1,0 +1,9 @@
+===== MATRIX MULTIPLICATION =====
+CPU: 0.001553 sec
+GPU Kernel: 0.000449536 sec
+cuBLAS: 0.00019968 sec
+
+===== SAXPY =====
+CPU: 0.002805 sec
+GPU Kernel: 0.000282496 sec
+cuBLAS: 0.000512 sec
